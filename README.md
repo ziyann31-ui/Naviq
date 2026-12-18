@@ -5,18 +5,14 @@
 ### Find your way. Stay in the know.
 
 <img src="https://img.shields.io/badge/Platform-Android-A5D742?style=for-the-badge&labelColor=0D0D0D" alt="Platform: Android">
-<img src="https://img.shields.io/github/v/release/OWNER/REPO?color=A5D742&label=Latest%20release&style=for-the-badge&labelColor=0D0D0D" alt="Latest release">
+<img src="https://img.shields.io/github/v/release/ziyann31-ui/Naviq?color=A5D742&label=Latest%20release&style=for-the-badge&labelColor=0D0D0D" alt="Latest release">
 <img src="https://img.shields.io/badge/Made%20with-Flutter-A5D742?style=for-the-badge&labelColor=0D0D0D" alt="Made with Flutter">
 
 <br><br>
 
-<a href="https://github.com/OWNER/REPO/releases/latest">
+<a href="https://github.com/ziyann31-ui/Naviq/releases/latest">
   <img src="https://img.shields.io/badge/%E2%86%93%20Download%20APK-Latest%20Release-A5D742?style=for-the-badge&labelColor=0D0D0D" alt="Download the latest APK">
 </a>
-
-<br>
-Replace **`OWNER/REPO`** in the release badge and download link with this repository's GitHub owner and repository name.
-
 </div>
 
 <hr style="border: 0; border-top: 1px solid #A5D742;">
@@ -81,7 +77,7 @@ Naviq brings campus essentials together in one place: find your way around, keep
 
 <details>
   <summary><strong>Where can I get the latest version?</strong></summary>
-  <p>Use the <a href="https://github.com/OWNER/REPO/releases/latest">latest GitHub release</a> linked above.</p>
+  <p>Use the <a href="https://github.com/ziyann31-ui/Naviq/releases/latest">latest GitHub release</a> linked above.</p>
 </details>
 
 <details>
@@ -91,7 +87,7 @@ Naviq brings campus essentials together in one place: find your way around, keep
 
 <details>
   <summary><strong>Where can I ask a question or report a problem?</strong></summary>
-  <p>Contact <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a>.</p>
+  <p>Contact <a href="mailto:supportnaviq@gmail.com">supportnaviq@gmail.com</a>.</p>
 </details>
 
 <hr style="border: 0; border-top: 1px solid #A5D742;">
@@ -99,16 +95,13 @@ Naviq brings campus essentials together in one place: find your way around, keep
 ## Roadmap
 
 - [ ] 🔜 Indoor map
-- [ ] 🔜 **[CONFIRMED_ROADMAP_ITEM_1]**
-- [ ] 🔜 **[CONFIRMED_ROADMAP_ITEM_2]**
-
-Replace the two roadmap placeholders with confirmed upcoming items before publishing, or remove those lines if there are no other confirmed plans.
+- [ ] 🔜 **Custom &amp; community timetable**
 
 <hr style="border: 0; border-top: 1px solid #A5D742;">
 
 <div align="center">
 
-<a href="TERMS_URL">Terms</a> &nbsp;·&nbsp; <a href="PRIVACY_URL">Privacy</a> &nbsp;·&nbsp; <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a>
+<a href="TERMS_URL">Terms</a> &nbsp;·&nbsp; <a href="PRIVACY_URL">Privacy</a> &nbsp;·&nbsp; <a href="mailto:supportnaviq@gmail.com">supportnaviq@gmail.com</a>
 
 <br><br>
 
