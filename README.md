@@ -10,8 +10,8 @@
 
 <br><br>
 
-<a href="https://github.com/ziyann31-ui/Naviq/releases/latest">
-  <img src="https://img.shields.io/badge/%E2%86%93%20Download%20APK-Latest%20Release-A5D742?style=for-the-badge&labelColor=0D0D0D" alt="Download the latest APK">
+<a href="https://github.com/ziyann31-ui/Naviq/releases/download/v1.0.0/app-release.apk">
+  <img src="https://img.shields.io/badge/%E2%86%93%20Download%20APK-v1.0.0-A5D742?style=for-the-badge&labelColor=0D0D0D" alt="Download Naviq v1.0.0 APK">
 </a>
 </div>
 
