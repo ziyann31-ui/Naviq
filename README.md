@@ -10,7 +10,7 @@
 
 <br><br>
 
-<a href="https://github.com/ziyann31-ui/Naviq/releases/latest">
+<a href="https://github.com/ziyann31-ui/Naviq/releases/latest/download/app-release.apk">
   <img src="https://img.shields.io/badge/%E2%86%93%20Download%20APK-v1.1.0-A5D742?style=for-the-badge&labelColor=0D0D0D" alt="Download Naviq v1.1.0 APK">
 </a>
 
@@ -96,11 +96,10 @@ Naviq brings campus essentials together in one place. Explore the outdoor campus
 
 ## How to Install
 
-1. Open the **Download APK** badge above to open the latest GitHub Release.
-2. Download the Naviq APK for Android.
-3. Open the downloaded APK on your device.
-4. If prompted, allow installation from your browser or file manager.
-5. Confirm the installation and open Naviq.
+1. Tap the **Download APK** badge above to download the latest Naviq APK directly.
+2. Open the downloaded APK on your device.
+3. If prompted, allow installation from your browser or file manager.
+4. Confirm the installation and open Naviq.
 
 > **Play Protect tip:** Android may warn about installing an APK outside Google Play. Review the prompt and proceed only if you trust the source.
 
@@ -110,7 +109,7 @@ Naviq brings campus essentials together in one place. Explore the outdoor campus
 
 <details>
   <summary><strong>Where can I download Naviq?</strong></summary>
-  <p>Use the <strong>Download APK</strong> badge above to open the latest GitHub Release.</p>
+  <p>Use the <strong>Download APK</strong> badge above to download the latest Naviq APK directly.</p>
 </details>
 
 <details>
