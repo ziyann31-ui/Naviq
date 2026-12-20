@@ -1,113 +1,103 @@
-<div align="center">
+🧭 Naviq
 
-# Naviq
+Your campus, in your pocket.
 
-### Find your way. Stay in the know.
+Naviq is an Android app that makes getting around Vidyalankar Polytechnic & VIT, Wadala East effortless — interactive maps, directions, notices, timetables, canteen menus, and more.
 
-<img src="https://img.shields.io/badge/Platform-Android-A5D742?style=for-the-badge&labelColor=0D0D0D" alt="Platform: Android">
-<img src="https://img.shields.io/github/v/release/ziyann31-ui/Naviq?color=A5D742&label=Latest%20release&style=for-the-badge&labelColor=0D0D0D" alt="Latest release">
-<img src="https://img.shields.io/badge/Made%20with-Flutter-A5D742?style=for-the-badge&labelColor=0D0D0D" alt="Made with Flutter">
+[![Version](https://img.shields.io/badge/version-v1.1.0-A5D742?style=for-the-badge&labelColor=0D0D0D&logoColor=0D0D0D)](https://github.com/ziyann31-ui/Naviq/releases)
+[![Latest Release](https://img.shields.io/github/v/release/ziyann31-ui/Naviq?style=for-the-badge&labelColor=0D0D0D&color=A5D742)](https://github.com/ziyann31-ui/Naviq/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Android-A5D742?style=for-the-badge&labelColor=0D0D0D&logo=android&logoColor=A5D742)](https://github.com/ziyann31-ui/Naviq/releases)
+[![Release Date](https://img.shields.io/github/release-date/ziyann31-ui/Naviq?style=for-the-badge&labelColor=0D0D0D&color=A5D742)](https://github.com/ziyann31-ui/Naviq/releases/latest)
 
-<br><br>
+---
 
-<a href="https://github.com/ziyann31-ui/Naviq/releases/download/v1.0.0/app-release.apk">
-  <img src="https://img.shields.io/badge/%E2%86%93%20Download%20APK-v1.0.0-A5D742?style=for-the-badge&labelColor=0D0D0D" alt="Download Naviq v1.0.0 APK">
-</a>
-</div>
+📱 About Naviq
 
-<hr style="border: 0; border-top: 1px solid #A5D742;">
+Navigating a big campus shouldn't be guesswork. Naviq is built for students and visitors of Vidyalankar Polytechnic & VIT (Wadala East, Mumbai) — covering the full campus area, all the way up to Wadala station.
 
-## About
+Whether you're a first-year trying to find your classroom, a senior hunting for the nearest xerox shop, or a visitor looking for the canteen — Naviq gets you there.
 
-Naviq brings campus essentials together in one place: find your way around, keep up with your timetable and notices, and look up the people and services you need. It’s made for students and everyone navigating campus life.
+> 🗺️ Code-free repo: Naviq is distributed as a signed APK via GitHub Releases. There is no source code in this repository — grab the latest APK below.
 
-<hr style="border: 0; border-top: 1px solid #A5D742;">
+---
 
-## Screenshots
+🚀 Download & Install
 
-<table>
-  <tr>
-    <td align="center" style="background-color: #0D0D0D; color: #A5D742; padding: 24px;">
-      <strong>Screenshots coming soon</strong><br>
-      <sub>App previews will appear here when screenshots are available.</sub>
-    </td>
-  </tr>
-</table>
+1. Tap the Download APK button above (it always fetches the latest release).
+2. Open the downloaded `app-release.apk` on your Android device.
+3. Allow the browser to install unknown apps when prompted (one-time, standard for APK installs).
+4. Launch Naviq — and you're on campus, digitally. 🎉
 
-<hr style="border: 0; border-top: 1px solid #A5D742;">
+Requirements: Android 8.0 (Oreo) or later.
 
-## What you can do
+---
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><strong>🗺️ Campus map</strong><br>Find places around campus.</td>
-    <td width="50%" valign="top"><strong>🗓️ Timetable</strong><br>Keep your schedule close.</td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>📣 Notices &amp; events</strong><br>Stay up to date with campus information.</td>
-    <td valign="top"><strong>🍽️ Canteen menu</strong><br>Check what’s on the menu.</td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>👥 Faculty directory</strong><br>Look up faculty members.</td>
-    <td valign="top"><strong>🆘 Safety &amp; emergency contacts</strong><br>Find important contacts when you need them.</td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>🌗 Light &amp; dark mode</strong><br>Choose the appearance that suits you.</td>
-    <td valign="top"><strong>🔐 Role-based access</strong><br>Access is tailored by role.</td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top"><strong>🔜 Indoor map — Coming Soon</strong><br>Indoor navigation is not available yet.</td>
-  </tr>
-</table>
+📸 Screenshots
 
-<hr style="border: 0; border-top: 1px solid #A5D742;">
+			
+Home	Campus Map	Get Directions	
+Place Details	Notice Board	Timetable	
+Canteen Menus	Faculty Directory	Settings & SOS	
 
-## How to install
+(Drop your screenshots into `docs/screenshots/` with these filenames, or swap the paths.)
 
-1. Open the **Download APK** link above and download the latest APK from Releases.
-2. Open the downloaded APK on your Android device.
-3. If prompted, allow your browser or file manager to install apps from this source.
-4. Confirm the installation, then open Naviq.
+---
 
-> **Play Protect tip:** Android may show a Play Protect warning when installing an APK from outside Google Play. Review the prompt and proceed only if you trust the source of the APK.
+✨ Features
 
-<hr style="border: 0; border-top: 1px solid #A5D742;">
+✅ Available Now (v1.1.0)
 
-## FAQ
+- 🗺️ Interactive outdoor campus map — Vidyalankar Polytechnic + VIT, Wadala East, covering the campus area extending up to Wadala station
+- 🧭 Get Directions — draws a route from your current location to any selected place on campus
+- 🏢 Place details with photo galleries — canteens, classrooms, offices, and shops (stationery, xerox/printing, snacks, etc. — inside and near campus)
+- 👨‍🏫 Faculty Directory — searchable staff listing
+- 📢 Notice Board — live notices and announcements, including emergency alerts
 
-<details>
-  <summary><strong>Where can I get the latest version?</strong></summary>
-  <p>Use the <a href="https://github.com/ziyann31-ui/Naviq/releases/latest">latest GitHub release</a> linked above.</p>
-</details>
+- 📅 Timetable — class schedules at a glance
+- 🍜 Canteen menus with photos
+- 🌙 Dark / Light theme toggle
+- 🔄 In-app update checker — notifies you when a new version is released
+- 🐞 Feedback / Report a Bug, directly from the app
+- 🚨 Safety & Emergency (SOS) quick access
+- 📜 Terms & Conditions and Privacy Policy pages
+- ☕ Support the developer ("Buy me a chai")
 
-<details>
-  <summary><strong>Does Naviq include indoor maps?</strong></summary>
-  <p>Not yet. Indoor maps are marked as coming soon.</p>
-</details>
+🔜 Coming Soon
 
-<details>
-  <summary><strong>Where can I ask a question or report a problem?</strong></summary>
-  <p>Contact <a href="mailto:supportnaviq@gmail.com">supportnaviq@gmail.com</a>.</p>
-</details>
+- 👥 Friend Location Sharing — add friends via username or QR code and see their location on the campus map, with full privacy controls: permission-based, revocable, and daily limits to prevent misuse
+- 🔔 Push notifications for new notices and emergency alerts
+- 🎪 Promotional/event banner slot on the home screen (college events, announcements)
 
-<hr style="border: 0; border-top: 1px solid #A5D742;">
+- 🛠️ Custom & community timetable — students can build and share their own timetable
+- 🏛️ Indoor campus map (pending building blueprints from the college)
 
-## Roadmap
+---
 
-- [ ] 🔜 Indoor map
-- [ ] 🔜 **Custom &amp; community timetable**
+❓ FAQ
 
-<hr style="border: 0; border-top: 1px solid #A5D742;">
+---
 
-<div align="center">
+☕ Support Naviq
 
-<a href="TERMS_URL">Terms</a> &nbsp;·&nbsp; <a href="PRIVACY_URL">Privacy</a> &nbsp;·&nbsp; <a href="mailto:supportnaviq@gmail.com">supportnaviq@gmail.com</a>
+Naviq is an independent, student-focused project — no ads, no tracking-for-profit. If it saves you from being late to class:
 
-<br><br>
+- ☕ Tap "Buy me a chai" inside the app
+- 🐞 Report bugs and suggest features — the best support is feedback
+- 📣 Tell a classmate about Naviq
 
-**Built by Zeyan Sayyed**
+---
 
-<br>
-<sub>Made for finding your way—and what matters—on campus.</sub>
+📬 Contact
 
-</div>
+Questions, bugs, or partnership ideas? Reach out anytime:
+
+- 📧 Email: [supportnaviq@gmail.com](mailto:supportnaviq@gmail.com)
+- 📦 Releases: [github.com/ziyann31-ui/Naviq/releases](https://github.com/ziyann31-ui/Naviq/releases)
+
+---
+
+[![Download APK](https://img.shields.io/badge/⬇_Download_APK-Latest_Release-A5D742?style=for-the-badge&logo=android&logoColor=0D0D0D&labelColor=0D0D0D)](https://github.com/ziyann31-ui/Naviq/releases/latest/download/app-release.apk)
+&nbsp;
+[![Contact](https://img.shields.io/badge/✉_Contact-supportnaviq@gmail.com-0D0D0D?style=for-the-badge&logo=gmail&logoColor=A5D742&labelColor=A5D742)](mailto:supportnaviq@gmail.com)
+
+© 2026 Naviq · Terms & Conditions and Privacy Policy are available inside the app
